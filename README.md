@@ -1,4 +1,6 @@
 # FFXIV Talk Typewriter
+[![Github Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-30363D?&logo=GitHub-Sponsors&logoColor=EA4AAA)](https://github.com/sponsors/ViewtifulSlayer/)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/ViewtifulSlayer)
 
 A Dalamud plugin for FINAL FANTASY XIV that paces NPC dialogue text, typing each
 line out at a configurable speed instead of showing it all at once.
